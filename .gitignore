@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+.env
+token
+# downloaded data and run outputs; only the small panel/split files are versioned
+/data/*
+!/data/meta/
+!/data/looo_splits/
+/results*/
